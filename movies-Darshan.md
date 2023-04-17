@@ -8,3 +8,4 @@
 ![shawshank redemption](https://www.slashfilm.com/img/gallery/why-the-original-shawshank-redemption-title-was-scrapped/l-intro-1643728507.jpg)
 ![whiplash](https://static01.nyt.com/images/2014/10/05/arts/05SUBTELLER2/05SUBTELLER2-superJumbo.jpg)
 https://www.instructables.com/Snake-the-Useless-Machine/
+https://www.instructables.com/Rigsby-Machine/

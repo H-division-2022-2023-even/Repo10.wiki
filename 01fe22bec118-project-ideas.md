@@ -7,7 +7,7 @@
 || |resistors|
 ||
 |2.| |Arduino| |touchpad| |arduino piano is an automated music device that receives signals from the touchpad and transmits them to the speaker and plays the paino via the signals. This is a very good enteratinment device and also relieves stress .| |https://www.instructables.com/ARDUINO-PIANO-3/  |
-|| |speakers| |DC Motors|
+|| |speakers| ||
 || |jumper wires| ||
 || || ||
 || || ||

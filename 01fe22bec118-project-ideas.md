@@ -1,7 +1,7 @@
 |SL. NO| |ELECTRONIC COMPONENTS            | |MECHANICAL COMPONENTS    | |MECHANISM/PRINCIPLE             | |LINKS                 |
 |------|-|---------------------------------|-|-------------------------|-|--------------------------------|-|----------------------|
 |1.    | |arduino               | |buttons and controller   | |Miniature retro arcade device, as the name suggests, is a device on which we can play our oldschool games without the distractions like smartphone or video games. This device serves as a very good entertainment device for killing time and also relieve our stress.| |https://www.instructables.com/Retro-Machine-With-Arduino/          |
-|| |A breadboard| |Toothpicks or wooden sticks|
+|| |A breadboard| ||
 || |lcd display|
 || |Jump wires|
 || |resistors|

@@ -11,3 +11,28 @@
 || |Power source| |Gears or pulleys|
 || || |Switches|
 || || |Arms or levers|
+
+
+
+## Components
+1. Arduino: The microcontroller is programmed to control the motors and switches in a pattern that creates a duel between the two useless machines.
+
+1. Connecting wires: These are used to connect the electronic components together.
+
+1. Power source: A battery or power supply is needed to power the motors and microcontroller.
+DC Motors: Two small DC motors are used to control the movement of the arms or levers that interact with the switches.
+
+1. Gears or pulleys: These are used to transmit the rotational motion of the motors to the arms or levers that interact with the switches.
+
+1. Switches: Two SPDT (single-pole, double-throw) switches are used to control the power to the motors.
+
+1. Arms or levers: These are attached to the motors and interact with the switches.
+
+1. The ultrasonic sensor: is used to detect objects in front of the device
+
+1. The breadboard and controller board: are used to connect and control the electronic components. 
+
+1. Jump wires: are used to connect the various components to the breadboard and controller board. 
+
+1. The 100uF capacitor: is used to stabilize the power supply to the servo motor.
+

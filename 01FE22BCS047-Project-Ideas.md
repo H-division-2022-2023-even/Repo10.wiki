@@ -14,7 +14,7 @@
 
 
 
-## Components
+# Components
 1. Arduino: The microcontroller is programmed to control the motors and switches in a pattern that creates a duel between the two useless machines.
 
 1. Connecting wires: These are used to connect the electronic components together.

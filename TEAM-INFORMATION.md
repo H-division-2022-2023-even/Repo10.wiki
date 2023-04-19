@@ -1,4 +1,4 @@
-|S.N|NAME|USN|Roll.NO|
+|S.N|NAME|USN|Roll.No|
 |----|-----|-----|------|
 |01|Tarun|01fe22bcs047||
 |02|Soujanya|01fe22bec113|828|

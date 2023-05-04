@@ -1,2 +1,2 @@
-Welcome to Repo10 wiki!!!
+Welcome to Repo10 wiki!
 
